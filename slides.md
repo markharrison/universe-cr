@@ -44,9 +44,13 @@ src: ./slides/07-github-copilot-review-agent.md
 ---
 
 ---
-src: ./slides/08-demos.md
+src: ./slides/08-github-copilot-review-agent-2.md
 ---
 
 ---
-src: ./slides/09-closing.md
+src: ./slides/09-demos.md
+---
+
+---
+src: ./slides/10-closing.md
 ---

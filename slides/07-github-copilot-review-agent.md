@@ -7,10 +7,7 @@ layout: content
 
 # GitHub Copilot Review Agent
 
-<div class="agent-card review-agent-callout" aria-hidden="true">
-  <StackIcon name="copilot" />
-  <span>Review Agent</span>
-</div>
+<ReviewAgentBadge />
 
 ::default::
 
@@ -28,7 +25,6 @@ layout: content
   <p>Copilot reviews your code and gives feedback,</p>
   <p class="review-agent-detail">Often with suggested changes you can apply in a couple of clicks.</p>
   <p>Use a branch ruleset to automatically request Copilot code review on pull requests.</p>
-  <p>Choose Lite, Balanced or Max review effort to match scrutiny to code risk.</p>
   <p>Custom instruction files give Copilot more context about your project.</p>
   <p class="review-agent-detail">They explain how to build, test and validate changes to follow your team's standards.</p>
 </div>
@@ -40,12 +36,6 @@ https://docs.github.com/copilot/how-tos/agents/copilot-code-review/automatic-cod
 -->
 
 <style scoped>
-.review-agent-callout {
-  top: 3px;
-  right: 0;
-  width: 188px;
-}
-
 .review-agent-stat {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
