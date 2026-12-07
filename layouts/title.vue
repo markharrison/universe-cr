@@ -1,0 +1,86 @@
+<script setup lang="ts">
+import SlideFrame from './SlideFrame.vue'
+</script>
+
+<template>
+  <SlideFrame class="deck-title-slide">
+    <template #artwork>
+      <div class="title-banner">
+        <slot name="banner" />
+      </div>
+    </template>
+    <template #title>
+      <slot name="title" />
+    </template>
+    <slot />
+  </SlideFrame>
+</template>
+
+<style scoped>
+.deck-title-slide {
+  --title-banner-width: 186px;
+  --deck-title-top: 50px;
+  --deck-content-top: 690px;
+
+  overflow: hidden;
+}
+
+.title-banner {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--title-banner-width);
+}
+
+.title-banner :deep(img) {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.deck-title-slide :deep(.deck-title) {
+  left: calc(var(--title-banner-width) + 32px);
+}
+
+.deck-title-slide :deep(.title-event) {
+  margin: 0;
+  color: var(--deck-accent);
+  font: 20px/1.2 Consolas, "Liberation Mono", monospace;
+  text-transform: uppercase;
+}
+
+.deck-title-slide :deep(.deck-title h1) {
+  margin-top: 44px;
+  color: #fff;
+  font-size: 96px;
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+.deck-title-slide :deep(.deck-content) {
+  right: 0;
+  bottom: 0;
+  left: var(--title-banner-width);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border-top: 4px solid #08872a;
+}
+
+.deck-title-slide :deep(.title-avatar) {
+  width: 116px;
+  height: 116px;
+  object-fit: contain;
+}
+
+.deck-title-slide :deep(.title-presenter) {
+  margin: 0;
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.deck-title-slide :deep(.title-presenter strong) {
+  color: #fff;
+}
+</style>

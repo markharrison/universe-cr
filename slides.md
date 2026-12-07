@@ -1,0 +1,52 @@
+---
+theme: default
+title: Agentic SDLC
+titleTemplate: '%s'
+info: |
+  ## Agentic SDLC
+
+  Mark Harrison\
+  <mark.harrison@microsoft.com>
+author: ""
+colorSchema: dark
+aspectRatio: 16/9
+canvasWidth: 1440
+wakeLock: false
+drawings:
+  enabled: false
+transition: fade
+routerMode: hash
+src: ./slides/01-universe.md
+---
+
+---
+src: ./slides/02-title.md
+---
+
+---
+src: ./slides/03-github.md
+---
+
+---
+src: ./slides/04-ai-powered.md
+---
+
+---
+src: ./slides/05-wave2-software-engineer.md
+---
+
+---
+src: ./slides/06-agentic-devops-stack.md
+---
+
+---
+src: ./slides/07-github-copilot-review-agent.md
+---
+
+---
+src: ./slides/08-demos.md
+---
+
+---
+src: ./slides/09-closing.md
+---
