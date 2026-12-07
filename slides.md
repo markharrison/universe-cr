@@ -1,9 +1,9 @@
 ---
 theme: default
-title: Agentic SDLC
+title: Code Review Agent
 titleTemplate: '%s'
 info: |
-  ## Agentic SDLC
+  ## Code Review Agent
 
   Mark Harrison\
   <mark.harrison@microsoft.com>

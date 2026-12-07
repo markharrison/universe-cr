@@ -2,7 +2,7 @@
 
 An editable presentation on Agentic DevSDLC
 
-[View the slides](https://markharrison.uk/agentic-sdlc/) |
+[View the slides](https://markharrison.uk/universe-cr/) |
 
 ## After cloning
 
