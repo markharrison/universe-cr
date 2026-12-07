@@ -25,8 +25,9 @@ layout: content
   <p>Copilot reviews your code and gives feedback,</p>
   <p class="review-agent-detail">Often with suggested changes you can apply in a couple of clicks.</p>
   <p>Use a branch ruleset to automatically request Copilot code review on pull requests.</p>
-  <p>Custom instruction files give Copilot more context about your project.</p>
-  <p class="review-agent-detail">They explain how to build, test and validate changes to follow your team's standards.</p>
+  <p>Give Copilot more context about your project:</p>
+  <p class="review-agent-detail"><strong>Custom instructions</strong>: set team standards and tell Copilot what to check in reviews (Active).</p>
+  <p class="review-agent-detail"><strong>Copilot Memory</strong>: learns repository facts and coding preferences over time (Passive).</p>
 </div>
 
 <!--
