@@ -1,5 +1,5 @@
 ---
-title: Demos
+title: Demo
 layout: content
 ---
 
@@ -9,7 +9,7 @@ import fireworks from './images/fireworks.jpg'
 
 ::title::
 
-# Demos
+# Demo
 
 ::default::
 

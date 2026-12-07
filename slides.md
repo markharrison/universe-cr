@@ -24,33 +24,37 @@ src: ./slides/02-title.md
 ---
 
 ---
-src: ./slides/03-github.md
+src: ./slides/03-demos.md
 ---
 
 ---
-src: ./slides/04-ai-powered.md
+src: ./slides/04-github.md
 ---
 
 ---
-src: ./slides/05-wave2-software-engineer.md
+src: ./slides/05-ai-powered.md
 ---
 
 ---
-src: ./slides/06-agentic-devops-stack.md
+src: ./slides/06-wave2-software-engineer.md
 ---
 
 ---
-src: ./slides/07-github-copilot-review-agent.md
+src: ./slides/07-agentic-devops-stack.md
 ---
 
 ---
-src: ./slides/08-github-copilot-review-agent-2.md
+src: ./slides/08-github-copilot-review-agent.md
 ---
 
 ---
-src: ./slides/09-demos.md
+src: ./slides/09-github-copilot-review-agent-2.md
 ---
 
 ---
-src: ./slides/10-closing.md
+src: ./slides/10-demos.md
+---
+
+---
+src: ./slides/11-closing.md
 ---

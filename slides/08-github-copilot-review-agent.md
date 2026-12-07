@@ -11,7 +11,7 @@ layout: content
 
 ::default::
 
-**AI helps us write code faster. Reviewing and approving it can become the bottleneck.**
+**AI helps us write code faster. Reviewing and approving has become the bottleneck.**
 
 <section class="review-agent-stat">
   <p class="review-agent-stat-value"><strong>17% → &gt;40%</strong></p>
