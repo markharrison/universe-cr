@@ -17,14 +17,14 @@ const primitives = [
   { key: 'skills', label: 'Skill(s)', icon: SkillsIcon },
 ]
 const spokes = [
-  { x1: 601, y1: 294, x2: 646, y2: 389, cx: 626, cy: 345 },
-  { x1: 846, y1: 294, x2: 801, y2: 389, cx: 822, cy: 345 },
-  { x1: 399, y1: 415, x2: 516, y2: 461, cx: 449, cy: 435 },
-  { x1: 1042, y1: 415, x2: 925, y2: 461, cx: 991, cy: 435 },
-  { x1: 399, y1: 625, x2: 503, y2: 582, cx: 437, cy: 609 },
-  { x1: 1042, y1: 625, x2: 942, y2: 582, cx: 997, cy: 609 },
-  { x1: 601, y1: 746, x2: 646, y2: 669, cx: 618, cy: 716 },
-  { x1: 846, y1: 746, x2: 812, y2: 669, cx: 832, cy: 716 },
+  { x1: 606.6, y1: 305.83, x2: 646, y2: 389, cx: 626, cy: 345 },
+  { x1: 839.79, y1: 307.12, x2: 801, y2: 389, cx: 822, cy: 345 },
+  { x1: 394.36, y1: 413.18, x2: 516, y2: 461, cx: 449, cy: 435 },
+  { x1: 1045.9, y1: 413.47, x2: 925, y2: 461, cx: 991, cy: 435 },
+  { x1: 394.42, y1: 626.89, x2: 503, y2: 582, cx: 437, cy: 609 },
+  { x1: 1045.81, y1: 626.64, x2: 942, y2: 582, cx: 997, cy: 609 },
+  { x1: 607.78, y1: 734.4, x2: 646, y2: 669, cx: 618, cy: 716 },
+  { x1: 840.17, y1: 732.8, x2: 812, y2: 669, cx: 832, cy: 716 },
 ]
 </script>
 
@@ -39,11 +39,11 @@ const spokes = [
 
   <div class="wave-layer wave-orbit" role="group" aria-label="Agentic layer around the software lifecycle">
     <svg viewBox="0 0 1440 810" class="wave-orbit-art" aria-hidden="true">
-      <ellipse cx="720" cy="520" rx="370" ry="225" class="wave-orbit-ring" />
       <g v-for="(spoke, index) in spokes" :key="index">
         <line :x1="spoke.x1" :y1="spoke.y1" :x2="spoke.x2" :y2="spoke.y2" class="wave-spoke" />
         <circle :cx="spoke.cx" :cy="spoke.cy" r="4.5" class="wave-spoke-dot" />
       </g>
+      <ellipse cx="720" cy="520" rx="370" ry="225" class="wave-orbit-ring" />
     </svg>
   </div>
 
@@ -215,7 +215,7 @@ const spokes = [
   position: absolute;
   top: 170px;
   left: 719px;
-  height: 96px;
+  height: 125px;
   border-left: 1px solid #71a70b;
 }
 
