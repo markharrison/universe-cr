@@ -7,7 +7,7 @@
   position: absolute;
   z-index: 10;
   inset: 0 0 auto;
-  border-top: 4px solid var(--deck-accent);
+  border-top: 4px solid #08872a;
   pointer-events: none;
 }
 </style>
