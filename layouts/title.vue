@@ -22,7 +22,7 @@ import SlideFrame from './SlideFrame.vue'
   --title-banner-height: calc(810px - var(--title-banner-top) - var(--deck-footer-height));
   --title-banner-width: calc(var(--title-banner-height) * 197 / 856);
   --deck-title-top: 50px;
-  --deck-content-top: calc(690px - var(--deck-footer-height));
+  --deck-content-top: calc(660px - var(--deck-footer-height));
 
   overflow: hidden;
 }
@@ -68,7 +68,8 @@ import SlideFrame from './SlideFrame.vue'
   display: flex;
   align-items: center;
   gap: 18px;
-  border-top: 4px solid #08872a;
+  box-sizing: border-box;
+  padding: 0 16px;
 }
 
 .deck-title-slide :deep(.title-avatar) {
@@ -79,11 +80,12 @@ import SlideFrame from './SlideFrame.vue'
 
 .deck-title-slide :deep(.title-presenter) {
   margin: 0;
-  font-size: 21px;
+  font-size: 20px;
   line-height: 1.5;
 }
 
 .deck-title-slide :deep(.title-presenter strong) {
   color: #fff;
+  font-size: 1.15em;
 }
 </style>
