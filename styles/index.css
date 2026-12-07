@@ -7,6 +7,7 @@
   --deck-margin-x: 62px;
   --deck-title-top: 26px;
   --deck-content-top: 126px;
+  --deck-footer-height: 54px;
 }
 
 /* Keep Slidev's navigation auto-hidden even when it would normally be pinned. */
@@ -64,29 +65,6 @@
   color: #d7dce0;
   font-size: 30px;
   line-height: 1.7;
-}
-
-.deck-footer {
-  position: absolute;
-  z-index: 3;
-  right: 24px;
-  bottom: 20px;
-  left: 24px;
-  display: flex;
-  align-items: flex-end;
-  color: var(--deck-email-color);
-  font-size: 14px;
-  line-height: 1.2;
-  white-space: nowrap;
-  pointer-events: none;
-}
-
-.deck-footer-email {
-  margin-left: auto;
-}
-
-.deck-footer a {
-  pointer-events: auto;
 }
 
 .deck-content p {

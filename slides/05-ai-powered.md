@@ -108,7 +108,7 @@ import robotChess from './images/robot-chess.jpg'
 
 .github-ai-diagram {
   position: absolute;
-  top: 355px;
+  top: 335px;
   left: 14px;
   width: 600px;
   pointer-events: none;

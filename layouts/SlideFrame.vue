@@ -8,9 +8,8 @@
     <main class="deck-content">
       <slot />
     </main>
-    <footer class="deck-footer">
+    <SlideFooter>
       <slot name="footer-left" />
-      <span class="deck-footer-email">mark.harrison@microsoft.com</span>
-    </footer>
+    </SlideFooter>
   </div>
 </template>

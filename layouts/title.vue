@@ -18,16 +18,18 @@ import SlideFrame from './SlideFrame.vue'
 
 <style scoped>
 .deck-title-slide {
-  --title-banner-width: 186px;
+  --title-banner-top: 4px;
+  --title-banner-height: calc(810px - var(--title-banner-top) - var(--deck-footer-height));
+  --title-banner-width: calc(var(--title-banner-height) * 197 / 856);
   --deck-title-top: 50px;
-  --deck-content-top: 690px;
+  --deck-content-top: calc(690px - var(--deck-footer-height));
 
   overflow: hidden;
 }
 
 .title-banner {
   position: absolute;
-  inset: 0 auto 0 0;
+  inset: var(--title-banner-top) auto var(--deck-footer-height) 0;
   width: var(--title-banner-width);
 }
 
@@ -35,7 +37,8 @@ import SlideFrame from './SlideFrame.vue'
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  object-position: left center;
 }
 
 .deck-title-slide :deep(.deck-title) {
@@ -60,7 +63,7 @@ import SlideFrame from './SlideFrame.vue'
 
 .deck-title-slide :deep(.deck-content) {
   right: 0;
-  bottom: 0;
+  bottom: var(--deck-footer-height);
   left: var(--title-banner-width);
   display: flex;
   align-items: center;

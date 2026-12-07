@@ -39,7 +39,7 @@ const spokes = [
 
   <div class="wave-layer wave-orbit" role="group" aria-label="Agentic layer around the software lifecycle">
     <svg viewBox="0 0 1440 810" class="wave-orbit-art" aria-hidden="true">
-      <ellipse cx="720" cy="520" rx="370" ry="245" class="wave-orbit-ring" />
+      <ellipse cx="720" cy="520" rx="370" ry="225" class="wave-orbit-ring" />
       <g v-for="(spoke, index) in spokes" :key="index">
         <line :x1="spoke.x1" :y1="spoke.y1" :x2="spoke.x2" :y2="spoke.y2" class="wave-spoke" />
         <circle :cx="spoke.cx" :cy="spoke.cy" r="4.5" class="wave-spoke-dot" />
@@ -374,7 +374,7 @@ const spokes = [
 
 .wave-services {
   position: absolute;
-  top: 706px;
+  bottom: calc(var(--deck-footer-height) + 8px);
   left: 1105px;
   color: var(--stack-lime);
   font-size: 18px;
